@@ -1,0 +1,9 @@
+flask
+gunicorn
+pandas
+numpy
+gspread
+oauth2client
+google-cloud-bigquery
+google-auth
+pyarrow==16.1.0 
